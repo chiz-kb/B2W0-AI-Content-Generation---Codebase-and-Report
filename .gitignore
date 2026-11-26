@@ -1,0 +1,27 @@
+@"
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Generated outputs and caches
+cache/
+outputs/
+tmp/
+*.tmp
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+"@ | Set-Content -Encoding utf8 .gitignore

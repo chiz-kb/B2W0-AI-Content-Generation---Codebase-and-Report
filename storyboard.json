@@ -1,0 +1,84 @@
+{
+  "title": "ተሰማኝ ድምፅ",
+  "language": "Amharic",
+  "audience": "AI and filmmaking community",
+  "shots": [
+    {
+      "id": "shot1",
+      "duration_sec": 8,
+      "prompt": "Deserted Addis Ababa street at dawn, cold blue tones, empty sidewalks, subtle wind, cinematic lighting",
+      "reference": null,
+      "music_cue": "ambient",
+      "narration": "እኔ ሲቀጥል ምሽቱ የሚወጣ ተወዳዳሪ ነበር። ከሁሉም ጎታ የሚደርሰው የህይወት ድምጽ ነበር።"
+    },
+    {
+      "id": "shot2",
+      "duration_sec": 10,
+      "prompt": "Underground military communication bunker, dim overhead lights, vintage analog radios, green indicator lights, realistic textures",
+      "reference": null,
+      "music_cue": "ambient",
+      "narration": "በዚህ ተመረጠ ቦታ ውስጥ ተሰማሪ የሆነውን ጥቂት ተክሎች እያስተገበርኩ ይቆም። ተደግፎ የተገቡትን ስልክ ማስተናገድ ተሞክሮ ነበር።"
+    },
+    {
+      "id": "shot3",
+      "duration_sec": 7,
+      "prompt": "Close‑up of hands turning dials on an old radio, tactile metal texture, soft focus background",
+      "reference": null,
+      "music_cue": "ambient",
+      "narration": "ሁልጊዜ ደግሞ ባለጊዜ ማንኛውም የምልክት ይዞ መስጠት ለማለት ሞክርቻለሁ።"
+    },
+    {
+      "id": "shot4",
+      "duration_sec": 5,
+      "prompt": "Radio screen displaying static, green waveform, faint text ‘Scanning…’",
+      "reference": null,
+      "music_cue": "ambient",
+      "narration": null
+    },
+    {
+      "id": "shot5",
+      "duration_sec": 6,
+      "prompt": "Radio crackles, a faint male voice emerges, distortion effects, close‑up of speaker grille",
+      "reference": null,
+      "music_cue": "synth",
+      "narration": null,
+      "dialogue": {
+        "sender": "አንድ ሰው ነህ?",
+        "translation": "Is anyone out there?"
+      }
+    },
+    {
+      "id": "shot6",
+      "duration_sec": 5,
+      "prompt": "Operator leans forward, hand on microphone, soft shadows",
+      "reference": null,
+      "music_cue": "synth",
+      "narration": null,
+      "dialogue": {
+        "operator": "እኛ እዚህ ነን።",
+        "translation": "We are here."
+      }
+    },
+    {
+      "id": "shot7",
+      "duration_sec": 5,
+      "prompt": "Radio crackles again, voice clearer, subtle smile on operator",
+      "reference": null,
+      "music_cue": "uplift",
+      "narration": null,
+      "dialogue": {
+        "sender": "እኛ ሰሙናል።",
+        "translation": "We hear you."
+      }
+    },
+    {
+      "id": "shot8",
+      "duration_sec": 10,
+      "prompt": "Sunrise silhouette of Addis Ababa skyline, warm golden light, gentle camera pan",
+      "reference": null,
+      "music_cue": "uplift",
+      "narration": "አሁን በተለዋዋጭ ሰዓት ብርሃን ይገኛል። ውጤት የለሽ ነገርን ይህ ጊዜ ቢቀጥል ነው።",
+      "end_card": true
+    }
+  ]
+}
